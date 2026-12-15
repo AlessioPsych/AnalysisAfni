@@ -16,6 +16,9 @@ fi
 
 cd $INPUTDIR
 
+export AFNI_COMPRESSOR=NONE
+export AFNI_AUTOGZIP=NO
+
 mean_files=(**.volreg+orig**.BRIK)
 
 for ((i=0; i<${#mean_files[@]}; i++)); do

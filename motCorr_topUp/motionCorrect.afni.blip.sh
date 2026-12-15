@@ -24,6 +24,8 @@ echo 'BLUR=$8, how much to blur the data for 3dQwarp? use -1 in general (no blur
 exit 1
 fi
 
+export OMP_NUM_THREADS=6
+
 Rscript $AFNI_TOOLBOXDIR/motCorr_topUp/motionCorrect.afni.blip.R $EPIDIR $TOPDIR $EPINUM $TOPNUM $EPILIST $TOPLIST $MAXLEV $BLUR
 
 
