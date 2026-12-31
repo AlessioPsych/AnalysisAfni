@@ -14,6 +14,8 @@ echo 'EPINUM=$3, which EPI run to cogerister everything to'
 exit 1
 fi
 
+export OMP_NUM_THREADS=6
+
 Rscript $AFNI_TOOLBOXDIR/motCorr_topUp/motionCorrectEPI.with.topUp.R $EPIDIR $TOPOUTCOMEDIR $EPINUM
 
 
